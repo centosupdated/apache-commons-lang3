@@ -3,7 +3,7 @@
 
 Name:           apache-%{short_name}
 Version:        3.1
-Release:        8%{?dist}
+Release:        9%{?dist}
 Summary:        Provides a host of helper utilities for the java.lang API
 License:        ASL 2.0
 URL:            http://commons.apache.org/%{base_name}
@@ -58,6 +58,9 @@ Summary:        API documentation for %{name}
 %doc LICENSE.txt NOTICE.txt
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 3.1-9
+- Mass rebuild 2013-12-27
+
 * Fri Sep 20 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 3.1-8
 - Add BuildRequires on apache-commons-parent >= 26-7
 
